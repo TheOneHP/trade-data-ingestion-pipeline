@@ -1,0 +1,7 @@
+year_month,corridor,modal,hs6,partner_iso2,net_kg,fob_usd
+2026-10,north-corridor,maritime,120190,CN,50000.00,21500.50
+2026-10,NORTH-CORRIDOR,maritime,120190,cn,50000.00,21500.50
+2026-10,north-corridor,fluvial,120190,NL,25000.00,10750.25
+2026-10,river-border,road,100590,VE,12000.00,4800.00
+2026-10,north-corridor,maritime,INVALID,CN,1000.00,500.00
+2026-13,north-corridor,maritime,120190,CN,-10.00,100.00
